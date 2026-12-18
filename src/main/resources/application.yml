@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: EmployeeDemoUsingSpringBoot
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/EmployeeTable
+    username: root
+    password: "@Chauhan99"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8083
