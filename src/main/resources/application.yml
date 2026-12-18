@@ -8,6 +8,7 @@ spring:
     password: "@Chauhan99"
     driver-class-name: com.mysql.cj.jdbc.Driver
 
+
   jpa:
     hibernate:
       ddl-auto: create
